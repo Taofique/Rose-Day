@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+:root {
+  background: radial-gradient(circle at top, #2a006f, #05010f);
+}
